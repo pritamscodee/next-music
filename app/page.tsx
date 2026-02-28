@@ -1,5 +1,10 @@
 import FeatureCourses from "@/components/FeatureCourses";
+import { GridBackgroundDemo } from "@/components/GridBackgroundDemo";
 import HeroSection from "@/components/HeroSection";
+import Instructers from "@/components/Instructers";
+import MovingCards from "@/components/MovingCards";
+import UpcomingWebiners from "@/components/UpcomingWebiners";
+import WhyChooseUs from "@/components/WhyChooseUs";
 import { main } from "motion/react-client";
 
 export default function Home() {
@@ -11,6 +16,12 @@ export default function Home() {
 
 <HeroSection/>
 <FeatureCourses/>
+<WhyChooseUs/>
+<GridBackgroundDemo/>
+<UpcomingWebiners/>
+<MovingCards/>
+
+<Instructers/>
 
    </main>
   );
